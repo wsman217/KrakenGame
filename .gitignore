@@ -1,0 +1,29 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.sln.DotSettings
+*.suo
+*.opensdf
+*.vcxproj.user
+*.vcxproj.filters
+*.VC.db
+Makefile
+CMakeLists.txt
+CMakeSettings.json
+
+# JetBrains Rider
+.idea/
+*.sln.DotSettings.user
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+/KrakenGame.code-workspace
