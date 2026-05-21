@@ -34,6 +34,10 @@ void AKrakenGameMode::RestartPlayer(AController* NewPlayer)
         {
             NewPlayer->Possess(NewPawn);
         }
+        else
+        {
+            Super::RestartPlayer(NewPlayer);
+        }
     }
     else
     {

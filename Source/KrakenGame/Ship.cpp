@@ -5,7 +5,7 @@ AShip::AShip()
 {
     PrimaryActorTick.bCanEverTick = true;
 
-    ShipMesh = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("ShipMesh"));
+    ShipMesh = CreateDefaultSubobject<USkeletalMeshComponent>(TEXT("ShipMesh"));
     RootComponent = ShipMesh;
     ShipMesh->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
     ShipMesh->SetIsReplicated(true);

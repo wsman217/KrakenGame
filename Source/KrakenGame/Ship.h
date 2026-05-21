@@ -42,7 +42,7 @@ protected:
     float MovementSpeed;
 
     UPROPERTY(VisibleAnywhere)
-    UStaticMeshComponent* ShipMesh;
+    USkeletalMeshComponent* ShipMesh;
 
 private:
     void MoveShip(float DeltaTime);
